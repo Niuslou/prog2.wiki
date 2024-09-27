@@ -3,3 +3,11 @@ Unihockey Seite
 - Clubs (Bülach, Winkel, Kloten)
 - Unihockey Geschichte
 - Kurze Einleitung zum Sport
+
+Verschiedene Seiten:
+- Homepage
+- Geschichts-Seite
+- Seite mit verschiedenen Skills und Tricks die nebenan Vorschau-Videos haben
+- Bildergalerie
+- evtl. Seite zu grössten Schweizer Clubs
+
