@@ -11,3 +11,4 @@ Verschiedene Seiten:
 - Bildergalerie
 - evtl. Seite zu grössten Schweizer Clubs
 
+[Wireframe_Homepage.pdf](https://github.com/user-attachments/files/17645490/Wireframe_Homepage.pdf)
