@@ -14,3 +14,14 @@ Heute habe ich das Wireframe zur Bildergalerie mit Figma erstellt. Jedoch weiss 
 
 01.11.24:
 Heute habe ich das Wireframe der Skills Seite erstellt, bei der ich geplant habe, dass die Skills rechts als Video zu sehen sind, bei dem man unter anderem das Video verlangsamen kann, um den Skill genauer sehen zu können. Auf der linken Seite, sollte eine kurze Beschreibung zum Skill sein, mit einer Anleitung, um ihn zu reproduzieren.
+
+08.11.24:
+Kontakt, Privacy Policy, über uns
+
+15.11.24:
+
+22.11.24:
+
+12.01.25:
+
+19.01.25:
